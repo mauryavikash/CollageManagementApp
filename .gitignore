@@ -1,0 +1,10 @@
+.env
+services/web/node_modules
+services/web/dist
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.tsbuildinfo
+.agent-cache/
+.github/modernize/.runtime/
